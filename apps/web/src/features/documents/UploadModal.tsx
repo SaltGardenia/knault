@@ -177,7 +177,7 @@ export function UploadModal({
             className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500 disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer"
           >
             {files.length > 0
-              ? `Add ${files.length} PDF${files.length === 1 ? '' : 's'} to Folder`
+              ? `Add ${files.length} File${files.length === 1 ? '' : 's'} to Folder`
               : 'Add to Folder'}
           </button>
         </div>

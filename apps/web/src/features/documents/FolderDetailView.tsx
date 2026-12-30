@@ -72,7 +72,7 @@ export function FolderDetailView({
             onClick={() => onOpenUpload(folder.id)}
             className="rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500 transition-colors cursor-pointer"
           >
-            + Add PDFs
+            + Add Files
           </button>
         </div>
       </div>
@@ -87,7 +87,7 @@ export function FolderDetailView({
             onClick={() => onOpenUpload(folder.id)}
             className="mt-4 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-medium text-white hover:bg-indigo-500 transition-colors cursor-pointer"
           >
-            Upload PDFs
+            Upload Files
           </button>
         </div>
       ) : (

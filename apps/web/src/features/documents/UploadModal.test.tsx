@@ -124,7 +124,7 @@ describe('UploadModal', () => {
       addFilesToInput(fileInput, [pdf]);
     });
 
-    const submitBtn = findButton(container, 'Add 1 PDF to Folder');
+    const submitBtn = findButton(container, 'Add 1 File to Folder');
     expect(submitBtn.disabled).toBe(false);
 
     act(() => {
@@ -167,7 +167,7 @@ describe('UploadModal', () => {
 
     expect(container.textContent).toContain('Skipped 1 unsupported file(s)');
 
-    const submitBtn = findButton(container, 'Add 1 PDF to Folder');
+    const submitBtn = findButton(container, 'Add 1 File to Folder');
     expect(submitBtn.disabled).toBe(false);
 
     act(() => {
@@ -181,7 +181,7 @@ describe('UploadModal', () => {
       addFilesToInput(fileInput, [mdFile]);
     });
     act(() => {
-      findButton(container, 'Add 1 PDF to Folder').click();
+      findButton(container, 'Add 1 File to Folder').click();
     });
 
     expect(onUpload).toHaveBeenCalledWith({
