@@ -2,6 +2,8 @@
 
 Thank you for your interest in contributing to **knault** (Knowledge Vault)! Every bug report, idea, documentation improvement, and pull request is welcome.
 
+> If you find **knault** useful, please give the repository a ⭐ **Star** on GitHub before contributing — it helps more learners and developers discover the project!
+
 ---
 
 ## Project Structure
@@ -132,6 +134,8 @@ pnpm --filter @knowledge-vault/web build
 ---
 
 ## How to Submit a Pull Request
+
+> **Before you start:** Please comment on the issue and wait to be assigned before opening a Pull Request so multiple contributors don't duplicate the same work.
 
 1. **Create a branch** from `main`:
    ```bash
